@@ -1,0 +1,12 @@
+// NULL pointer
+
+#include <iostream>
+using namespace std;
+
+int main(){
+
+    int *ptr = NULL;
+    cout << ptr << "\n";
+
+    return 0;
+}
